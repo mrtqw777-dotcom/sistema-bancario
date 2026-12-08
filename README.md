@@ -120,22 +120,22 @@ Resultado de ejecución en Pydroid 3:
 ## Evidencias de pruebas
 
 ### 1. Apertura de cuenta ($0.00)
-![Apertura de cuenta](evidencias/01_apertura_cuenta.jpg)
+![Apertura de cuenta](01_apertura_cuenta.jpg)
 
 ### 2. Depósito de $1,000.00 y retiro de $350.00 ($650.00)
-![Depósito y retiro](evidencias/02_deposito_y_retiro.jpg)
+![Depósito y retiro](02_deposito_y_retiro.jpg)
 
 ### 3. Validación de saldo insuficiente ($700.00)
-![Error saldo insuficiente](evidencias/03_error_saldo_insuficiente.jpg)
+![Error saldo insuficiente](03_error_saldo_insuficiente.jpg)
 
 ### 4. Validación de importe inválido
-![Error importe inválido](evidencias/04_error_importe_invalido.jpg)
+![Error importe inválido](04_error_importe_invalido.jpg)
 
 ### 5. Persistencia tras reiniciar la aplicación
-![Persistencia](evidencias/05_persistencia_reinicio.jpg)
+![Persistencia](05_persistencia_reinicio.jpg)
 
 ### 6. Retiro total ($650.00) dejando saldo en $0.00
-![Retiro total](evidencias/06_retiro_total_cero.jpg)
+![Retiro total](06_retiro_total_cero.jpg)
 
 ### 7. Ejecución de pruebas automatizadas (`test_banco.py`)
-![Pruebas automatizadas](evidencias/07_pruebas_unitarias.jpg)
+![Pruebas automatizadas](07_pruebas_unitarias.jpg)
